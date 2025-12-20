@@ -30,7 +30,7 @@ Serão gerados:
 
 ### Conceitos
 
-#### Cog
+> #### Cog
 
 O **Cog** é o comando base do `discord.py`.
 Ele é essencial para qualquer aplicação, pois organiza e registra os comandos do bot de forma modular.
@@ -44,7 +44,7 @@ Neles, normalmente são criados métodos reutilizáveis, como:
 * Ações auxiliares
 * Funções compartilhadas entre comandos
 
-#### Components
+> #### Components
 
 Os **Components** são responsáveis pelos elementos interativos do Discord, como:
 
