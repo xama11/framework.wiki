@@ -16,9 +16,15 @@ class UserModel(BaseModel):
 ```
 
 ## Métodos
-### UserModel().find(id=1)
-### UserModel().add(param=value)
-### UserModel().filter(param=value).first()
-### UserModel().filter(param=value).all()
-### UserModel().delete(param=value)
-### UserModel().edit(where={'id': 1}, param='new_value')
+```python
+UserModel().add(param=value)
+
+UserModel().filter(param=value).first()
+UserModel().filter(param=value).all()
+
+UserModel().find(id=1)
+
+UserModel().delete(param=value)
+
+UserModel().edit(where={'id': 1}, param='new_value')
+```
