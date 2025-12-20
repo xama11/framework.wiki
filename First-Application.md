@@ -19,8 +19,7 @@ Pronto! Agora você já pode usufruir do **xama11**.
 python3 cli.py --ccc Help
 ```
 
-Ao executar esse comando no terminal, o ambiente inicial do projeto é preparado automaticamente.
-Esse processo cria a estrutura base necessária para o funcionamento do framework.
+Ao executar esse comando no terminal, criamos o que é preciso para ter o seu comando.
 
 Serão gerados:
 
@@ -53,3 +52,5 @@ Os **Components** são responsáveis pelos elementos interativos do Discord, com
 * Select Menus (Selectors)
 
 É nessa camada que você constrói a interação direta com o usuário.
+
+[Components](https://github.com/xama11/framework/wiki/Components)
