@@ -7,3 +7,10 @@
 ```
 
 Pronto! Agora você pode usufruir do xama11.
+
+### First Command
+```md
+python3 cli.py --ccc Help
+```
+
+Ao usar este comando em seu terminal, você prepara o seu ambiente para configurar o seu comando, nele é criado o Cog, Containers e Components.
