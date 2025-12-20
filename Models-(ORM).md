@@ -27,4 +27,7 @@ UserModel().find(id=1)
 UserModel().delete(param=value)
 
 UserModel().edit(where={'id': 1}, param='new_value')
+
+UserModel().get(params='discordId').first()
+UserModel().get(params='discordId').all()
 ```
