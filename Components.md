@@ -91,3 +91,5 @@ class TMPHelpSeletor(discord.ui.View):
     async def select_callback(self, interaction:discord.Interaction):
         await interaction.response.send_message(interaction.data['values'][0], ephemeral=True)
 ```
+
+Inicialmente, quando um botão é criado ele já é persistente (funciona para sempre, mesmo se o seu bot reiniciar). Caso, queira deixar o botão sendo temporário, coloque `TMP` como prefixo, ficará assim, `TMPHelpSeletor`. Com o botão não sendo persistente, você pode colocar mais parâmetros na classe principal.
