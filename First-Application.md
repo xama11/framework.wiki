@@ -1,4 +1,4 @@
-### Guide
+### Install
 ```md
 # Install the framework
 1. git clone https://github.com/xama11/framework xama11-app
