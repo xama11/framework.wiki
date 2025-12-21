@@ -12,7 +12,7 @@ python3 cli.py --model giveaways
 ```
 
 
-### Configurando
+## Configurando
 ```python
 # application/cogs/giveaways.py
 @app_commands.command(name="giveaways", description="Giveaways description")
