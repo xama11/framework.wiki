@@ -77,6 +77,26 @@ python3 octapus.py load:migrate refresh
 
 ---
 
+### 2. Load (Database Seeding/Migration)
+
+The `load` command is used to run database migrations.
+
+```bash
+python3 octapus.py load:migrate <option>
+```
+
+#### Options
+
+- `fresh`: Runs all migrations from scratch (setup).
+- `refresh`: Re-runs migrations (force update).
+
+#### Example
+
+```bash
+# Setup database
+python3 octapus.py load:migrate fresh
+```
+
 ## Help
 
 To view quick help in the terminal:

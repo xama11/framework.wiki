@@ -6,3 +6,5 @@ Guide
 * 3. Selectors
 - [Models](https://github.com/xama11/framework/wiki/Models-(ORM))
 - [Scheduler](https://github.com/xama11/framework/wiki/Scheduler)
+- [Decorators](https://github.com/xama11/framework/wiki/Decorators)
+- [Web Dashboard](https://github.com/xama11/framework/wiki/Web-Dashboard)
